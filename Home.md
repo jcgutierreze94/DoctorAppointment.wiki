@@ -34,7 +34,7 @@ Los metodos creados fueron los siguientes:
 
 • Guías: 
 Al inicio del programa se pedira una autentificacion.
-* El usuario es: jgutierr
+* El usuario es: admin
 * El password es: Pass123
 
 
